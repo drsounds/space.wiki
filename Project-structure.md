@@ -31,9 +31,9 @@ The use of framework is done by importing the features you want to use
   <head>
 
      <style>
-     @import url("<project_dir>/css/variables.css"); <- Import variables
-     @import url("<project_dir>/css/features/core/index.css"); <- Import the core framework (Required)
-     @import url("<project_dir>/css/features/flat/index.css"); <- Import flat framework
+     @import url("<project_dir>/css/variables.css"); /* Import variables */
+     @import url("<project_dir>/css/features/core/index.css"); /* Import the core framewore (Required) */
+     @import url("<project_dir>/css/features/flat/index.css"); /* Import flat the feature */
      </style>
    </head>
    <body class="sp-core">
